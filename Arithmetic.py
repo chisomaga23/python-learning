@@ -41,3 +41,16 @@ print("positive_samples:", positive_samples)
 print("negative_samples:", negative_samples)
 print("positive_samples_percentage:", positive_samples_percentage)
 print("negative_samples_percentage:", negative_samples_percentage)
+
+U = 20 <= 7
+print(U)
+
+sample_count = 50
+required_sample = 40
+
+print(sample_count > required_sample)
+print(sample_count < required_sample)
+print(sample_count == required_sample)
+print(sample_count <= required_sample)
+print(sample_count >= required_sample)
+print(sample_count != required_sample)
